@@ -58,12 +58,12 @@
     }
   },
   "devDependencies": {
-    "@modelcontextprotocol/client": "2.4.0",
-    "@modelcontextprotocol/server": "2.4.0",
-    "@types/node": "26.6.6",
-    "ai": "7.0.176",
-    "fast-check": "4.10.3",
-    "typescript": "7.0.2"
+    "@modelcontextprotocol/client": "2.6.0",
+    "@modelcontextprotocol/server": "2.6.0",
+    "@types/node": "26.6.12",
+    "ai": "7.1.18",
+    "fast-check": "5.0.1",
+    "typescript": "7.1.2"
   },
   "keywords": [
     "ai-agents",
