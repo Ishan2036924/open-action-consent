@@ -24,10 +24,10 @@ classifiers = [
 mcp = ["mcp>=2.3,<3"]
 browser = ["mcp>=2.3,<3", "playwright>=1.50"]
 approver = ["starlette>=0.40", "uvicorn>=0.30"]
-openai-agents = ["openai-agents>=0.24,<0.30"]
+openai-agents = ["openai-agents>=0.24,<0.31"]
 langgraph = ["langgraph>=1.2,<2"]
 litellm = ["litellm[proxy]>=1.108,<2"]  # not in `all`: the LiteLLM proxy pins many packages of its own
-all = ["mcp>=2.3,<3", "playwright>=1.50", "starlette>=0.40", "uvicorn>=0.30", "openai-agents>=0.24,<0.30", "langgraph>=1.2,<2"]
+all = ["mcp>=2.3,<3", "playwright>=1.50", "starlette>=0.40", "uvicorn>=0.30", "openai-agents>=0.24,<0.31", "langgraph>=1.2,<2"]
 test = ["pytest>=8", "anyio>=4", "hypothesis>=6.100"]
 
 [project.scripts]
